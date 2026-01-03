@@ -1,0 +1,32 @@
+.text-merah{
+    color: red;
+    font-size: 16pt;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: yellow;
+    padding-left: 10px;
+}
+
+.tombol-hijau{
+    background-color: green;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+.tombol-merah{
+    background-color: red;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+.tombol-kuning{
+    background-color: yellow;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
